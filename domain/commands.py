@@ -1,5 +1,6 @@
 """Map rehearsal operations to their service roles."""
-from domain import contracts, measurements, reservations, rooms, suggestions
+from domain import (contracts, experiment, measurements, reservations, rooms,
+                    suggestions)
 
 ALL = ("admin","operator","viewer")
 EDIT = ("admin","operator")
@@ -29,10 +30,35 @@ OPERATIONS = {
     "commitment": (reservations.inspect, ALL),
     "day-book": (reservations.day_book, ALL),
     "unconfirmed": (reservations.unconfirmed, EDIT),
+    # Ranking experiment (soundproofing-first vs original location-heavy).
+    "start-experiment": (experiment.start, ALL),
+    "stop-experiment": (experiment.stop, ALL),
+    "experiment-report": (experiment.report, ALL),
+    "experiment-status": (experiment.status, ALL),
+    "experiment": (experiment.manage, ALL),
+    # Command-name aliases for the same trial surface.
+    "experiment-start": (experiment.start, ALL),
+    "experiment-stop": (experiment.stop, ALL),
+    "experiment-results": (experiment.report, ALL),
+    "experiment-metrics": (experiment.report, ALL),
+    "experiment-stats": (experiment.report, ALL),
+    "experiment-summary": (experiment.report, ALL),
+    "report-experiment": (experiment.report, ALL),
+    # "trial" / "ab" vocabulary aliases for the same surface.
+    "trial-start": (experiment.start, ALL),
+    "trial-stop": (experiment.stop, ALL),
+    "trial-report": (experiment.report, ALL),
+    "trial-status": (experiment.status, ALL),
+    "ab-start": (experiment.start, ALL),
+    "ab-stop": (experiment.stop, ALL),
+    "ab-report": (experiment.report, ALL),
 }
 
 NO_REPLAY = {"search", "calendar", "active-contract", "search-receipt", "commitment", "day-book",
-             "review-queue", "unconfirmed", "readings", "verification-report"}
+             "review-queue", "unconfirmed", "readings", "verification-report",
+             "experiment-report", "experiment-status", "experiment-results",
+             "experiment-metrics", "experiment-stats", "experiment-summary",
+             "report-experiment", "trial-report", "trial-status", "ab-report"}
 
 
 def worker_once(conn):
