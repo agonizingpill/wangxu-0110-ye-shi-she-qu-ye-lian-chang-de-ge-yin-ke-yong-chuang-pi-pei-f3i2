@@ -1,0 +1,6 @@
+[
+  {"code":"ROOM-SOUTH","name":"South rehearsal annex","district":"South","capacity":12,"night_allowed":true},
+  {"code":"ROOM-EAST","name":"East shared workshop","district":"East","capacity":9,"night_allowed":true},
+  {"code":"ROOM-OLD","name":"Old dance studio","district":"South","capacity":14,"night_allowed":true},
+  {"code":"ROOM-CLASS","name":"Afternoon teaching room","district":"South","capacity":20,"night_allowed":false}
+]

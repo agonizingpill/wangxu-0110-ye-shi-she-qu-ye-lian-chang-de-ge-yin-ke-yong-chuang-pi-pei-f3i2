@@ -1,0 +1,6 @@
+[
+  {"code":"WIN-SOUTH","room":"ROOM-SOUTH","day":"2026-12-18","starts":1140,"ends":1260},
+  {"code":"WIN-EAST","room":"ROOM-EAST","day":"2026-12-18","starts":1160,"ends":1280},
+  {"code":"WIN-OLD","room":"ROOM-OLD","day":"2026-12-18","starts":1140,"ends":1290},
+  {"code":"WIN-DAY","room":"ROOM-CLASS","day":"2026-12-18","starts":900,"ends":960}
+]

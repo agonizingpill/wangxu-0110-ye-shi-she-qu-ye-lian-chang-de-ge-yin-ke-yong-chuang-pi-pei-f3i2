@@ -1,0 +1,5 @@
+[
+  {"code":"MIC-SOUTH","room":"ROOM-SOUTH","layout":"spectral","day":"2026-12-14","inspector":"Lin desk","source_level":81,"indoor_level":77,"adjoining_level":36},
+  {"code":"MIC-EAST","room":"ROOM-EAST","layout":"basic","day":"2026-12-10","inspector":"Chen desk","source_level":72,"adjoining_level":34},
+  {"code":"MIC-OLD","room":"ROOM-OLD","layout":"spectral","day":"2026-07-10","inspector":"Yu desk","source_level":76,"indoor_level":75,"adjoining_level":34}
+]
